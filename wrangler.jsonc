@@ -1,0 +1,24 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cloudflare-email-inbox",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "observability": {
+    "enabled": true
+  },
+  "kv_namespaces": [
+    {
+      "binding": "MAILBOX",
+      "id": "3c4bce591ef0444fa20d7216208481d6",
+      "preview_id": "f0e823b6b3e6469b8cb13ded4e0e4d4f"
+    }
+  ],
+  // 设置页（/settings）使用的非机密变量。留空则自动查找。
+  // API Token 不在这里：请用 `npx wrangler secret put CF_API_TOKEN` 设置 secret。
+  "vars": {
+    "FORWARD_TO": "Mdir147369",
+    "CF_ACCOUNT_ID": "mdir",
+    "CF_ZONE_ID": "Mdir147369",
+    "TURNSTILE_SITE_KEY": "Mdir147369"
+  }
+}

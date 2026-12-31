@@ -1,0 +1,22 @@
+{
+  "name": "cloudflare-email-inbox",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cloudflare Email Worker inbox: receive, parse, store in KV, and display emails on the web.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node --test",
+    "check": "node --check src/index.js && node --check test/worker.test.js"
+  },
+  "dependencies": {
+    "postal-mime": "^2.1.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
